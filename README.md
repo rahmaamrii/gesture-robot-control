@@ -122,4 +122,4 @@ Offline tools: `hand3d_node.py` (record), `to_vrgd.py` (convert to the VR-GD JSO
 
 ## Acknowledgements
 
-VR-GD dataset (please cite the dataset paper), Google MediaPipe Hand Landmarker, Kinova `ros2_kortex_vision` and Kortex API.
+VR-GD dataset (https://sites.google.com/site/benkhalifaanouar1/6-datasets#h.nzos3chrzmb2), Google MediaPipe Hand Landmarker, Kinova `ros2_kortex_vision` and Kortex API.
