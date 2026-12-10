@@ -1,0 +1,6 @@
+# perception + model venv, created with:  python3 -m venv --system-site-packages ~/hand_venv
+# rclpy and message_filters come from ROS 2 Humble (system site packages)
+numpy==1.21.5            # same as Ubuntu 22.04 / ROS 2 Humble
+opencv-contrib-python>=4.7,<4.8
+mediapipe
+torch                    # CPU build is enough for real time

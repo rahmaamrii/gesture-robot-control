@@ -1,0 +1,7 @@
+models/*
+!models/README.md
+recordings/
+calib/
+__pycache__/
+*.pyc
+*.npz
